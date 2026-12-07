@@ -7,10 +7,10 @@
    ========================================================================== */
 export const DEFAULT_DATA = {
   profile: {
-    name: 'Karthick', fullName: 'Karthick M', role: 'AI Engineer | Python & LLM Developer',
+    name: 'Karthick', fullName: 'Karthick M', role: 'Junior Technical Consultant | AI & LLM Developer',
     headline: 'I build AI that reads invoices so people don\'t have to.',
     intro: 'Self-hosted LLMs, OCR and RAG pipelines that take documents from email straight into SAP Business One — no manual data entry.',
-    about: "I'm an AI Engineer at Avaniko Technologies, Chennai, with 1+ year of hands-on experience building production document AI. I built an end-to-end invoice automation system: it reads invoices directly from email, extracts data with PaddleOCR and a self-hosted, quantized Qwen 3.6 35B LLM, converts it to structured JSON and stores it in SAP Business One and the database automatically. I come from an M.Com background, so I understand the accounting process and the code that automates it.",
+    about: "I'm a Junior Technical Consultant at Avaniko Technologies, Chennai, with 1+ year of hands-on experience in AI and LLM development, building production document AI. I built an end-to-end invoice automation system: it reads invoices directly from email, extracts data with PaddleOCR and a self-hosted, quantized Qwen 3.6 35B LLM, converts it to structured JSON and stores it in SAP Business One and the database automatically. I come from an M.Com background, so I understand the accounting process and the code that automates it.",
     location: 'Chennai, India',
     available: true,                           // shows the green "Open to opportunities" badge
     email: 'karthickweb6@gmail.com',
